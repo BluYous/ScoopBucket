@@ -1,10 +1,10 @@
 {
-    "version": "2.43",
+    "version": "2.44",
     "description": "PsExec's most powerful uses include launching interactive command-prompts on remote systems and remote-enabling tools like IpConfig that otherwise do not have the ability to show information about remote systems.",
     "homepage": "https://docs.microsoft.com/en-us/sysinternals/downloads/psexec",
     "license": "Freeware",
     "url": "https://download.sysinternals.com/files/PSTools.zip",
-    "hash": "a9ca77dfe03ce15004157727bb43ba66f00ceb215362c9b3d199f000edaa8d61",
+    "hash": "740ac6fb1131e51e3698615388143e2a43ff45d65b8169be20ea8a40aaa6efb3",
     "architecture": {
         "64bit": {
             "bin": [
